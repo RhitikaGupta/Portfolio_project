@@ -1,0 +1,72 @@
+/* General Styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fefefe;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #6c63ff;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about img {
+  width: 150px;
+  border-radius: 50%;
+  margin: 20px 0;
+}
+
+.skills ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.skills li {
+  background: #e0e0e0;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+.projects {
+  display: grid;
+  gap: 20px;
+}
+
+.project-card {
+  background: #fafafa;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.project-card img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 5px;
+}
+
+.contact p {
+  margin: 10px 0;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
